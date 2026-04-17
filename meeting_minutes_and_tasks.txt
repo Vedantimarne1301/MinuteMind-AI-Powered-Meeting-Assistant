@@ -1,0 +1,31 @@
+**Meeting Minutes:**
+
+**Date:** [Insert Date]
+**Attendees:** [Insert Names and Titles]
+**Objective:** Review of Q2 performance and outlook for Q3.
+
+**Key Points Discussed:**
+
+1. The company has adopted a conservative approach to managing leverage, resulting in a healthy Tier 1 Capital Ratio of 12.5%.
+2. The forecast for the coming quarter (Q3) is positive, with expected revenue of $135 million and 8% quarter-over-quarter growth.
+3. The growth is primarily driven by the company's cutting-edge blockchain chain solutions and AI-driven predictive analytics.
+4. The upcoming IPO of the FinTech subsidiary PayPlus is expected to raise $200 million, significantly bolstering liquidity and paving the way for aggressive growth strategies.
+
+**Decisions Made:**
+
+1. The company will continue to maintain a conservative approach to managing leverage.
+2. The management team will focus on executing the growth strategies outlined in the Q3 forecast.
+3. The company will provide regular updates on the progress of the PayPlus IPO.
+
+**Task List:**
+
+1. **Assignee:** [Name], **Deadline:** [Insert Date]
+   - Review and finalize the Q3 forecast, including revenue projections and growth strategies.
+2. **Assignee:** [Name], **Deadline:** [Insert Date]
+   - Develop a comprehensive plan for executing the growth strategies outlined in the Q3 forecast.
+3. **Assignee:** [Name], **Deadline:** [Insert Date]
+   - Provide regular updates on the progress of the PayPlus IPO, including any changes to the expected timeline or revenue projections.
+4. **Assignee:** [Name], **Deadline:** [Insert Date]
+   - Develop a plan for maintaining a healthy Tier 1 Capital Ratio, including strategies for managing leverage and ensuring adequate liquidity.
+5. **Assignee:** [Name], **Deadline:** [Insert Date]
+   - Review and finalize the company's communication strategy for the Q3 forecast and PayPlus IPO, including any necessary updates to shareholders or investors.

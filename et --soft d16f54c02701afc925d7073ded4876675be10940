@@ -1,0 +1,26 @@
+[33mcommit 215850e778f75b84126134f614e83539209f2e3b[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: Vedanti <13vedanti@gmail.com>
+Date:   Wed Feb 18 15:29:59 2026 +0530
+
+    first commit
+
+.gitignore
+requirements.txt
+simple_llm.py
+
+[33mcommit d16f54c02701afc925d7073ded4876675be10940[m
+Author: Vedanti <13vedanti@gmail.com>
+Date:   Sat Jan 31 01:08:49 2026 +0530
+
+    Initial commit
+
+.gitignore
+.gradio/certificate.pem
+hello.py
+meeting_minutes_and_tasks.pdf
+meeting_minutes_and_tasks.txt
+sample-meeting.wav
+simple_llm.py
+simple_speechtotext.py
+speech2textapp.py
+speech_analyzer.py
